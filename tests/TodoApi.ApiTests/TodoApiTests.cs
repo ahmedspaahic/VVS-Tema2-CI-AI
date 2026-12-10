@@ -184,7 +184,7 @@ public class TodoApiTests : IDisposable
 
             var response = await PostTodo(client, new { title, priority });
 
-            Assert.Equal(HttpStatusCode.Created, response.StatusCode);
+            Assert.True(response.StatusCode == HttpStatusCode.Created, $"i={i} priority={priority} len={title.Length} status={response.StatusCode} body={await response.Content.ReadAsStringAsync()}");
         }
     }
 
