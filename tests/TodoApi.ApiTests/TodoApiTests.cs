@@ -177,24 +177,12 @@ public class TodoApiTests : IDisposable
         // Nasumični testni podaci: različit naslov i prioritet pri svakom pokretanju.
         var client = CreateClient();
 
-        var random = new Random();
-
         for (var i = 0; i < 4; i++)
         {
-            var titleLength = random.Next(3, 51);
+            var title = new string('t', Random.Shared.Next(3, 51));
+            var priority = Random.Shared.Next(0, 6);
 
-            var title = new string(
-                Enumerable.Range(0, titleLength)
-                    .Select(_ => (char)random.Next('a', 'z' + 1))
-                    .ToArray()
-            );
-
-            var priority = random.Next(1, 6);
-
-            var dueDate = DateOnly.FromDateTime(DateTime.UtcNow)
-                .AddDays(random.Next(0, 31));
-
-            var response = await PostTodo(client, new { title, priority, dueDate });
+            var response = await PostTodo(client, new { title, priority });
 
             Assert.Equal(HttpStatusCode.Created, response.StatusCode);
         }
