@@ -15,6 +15,7 @@ tests/TodoApi.ApiTests/      # xUnit + WebApplicationFactory, black-box API test
 docs/specifikacija-api.md    # funkcionalna specifikacija (osnova za black-box testove)
 docs/test-slucajevi.md       # klase ekvivalencije, granične vrijednosti, tabela test slučajeva
 docs/branch-protection.md    # Quality Gate: uputstvo za Branch Protection
+docs/faza3/                  # protokol AI dijagnostike, rezultati i sirovi CI logovi
 ```
 
 ## Pokretanje lokalno
@@ -49,3 +50,14 @@ Na svaki push i pull request prema `main` workflow:
 5. objavljuje rezultate testova kao check "Test rezultati" (vidljivo u PR-u).
 
 Job `build-and-test` je required status check za `main`, pa PR s palim testom ne može biti mergan (vidi `docs/branch-protection.md`).
+
+## Faza 3: simulacija defekata i AI dijagnostika
+
+| Scenarij | PR | Tip greške |
+|---|---|---|
+| 1 | [#1](https://github.com/ahmedspaahic/VVS-Tema2-CI-AI/pull/1) | logička greška (cjelobrojno dijeljenje u statistici) |
+| 2 | [#2](https://github.com/ahmedspaahic/VVS-Tema2-CI-AI/pull/2) | konfiguracija okruženja (`global.json` fiksira SDK 9) |
+| 3 | [#3](https://github.com/ahmedspaahic/VVS-Tema2-CI-AI/pull/3) | flaky test (nasumični prioritet 0–5) |
+
+Postupak je u `docs/faza3/protokol-ai-dijagnostike.md`, a rezultati i uporedna tabela u `docs/faza3/rezultati.md`.
+

@@ -3,7 +3,10 @@
 name: CI
 
 on:
+  # push samo na main (nakon merge-a); za ostale grane CI pokreće pull_request,
+  # pa se isti commit ne testira dva puta.
   push:
+    branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -29,8 +32,9 @@ jobs:
       - name: Setup .NET (verzija iz global.json)
         uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: '10.0.405'
+          global-json-file: global.json   # jedini izvor istine za verziju SDK-a
 
+      # Dijagnostika okruženja (uveden nakon scenarija 2 iz Faze 3): u logu se odmah vidi koji SDK je izabran.
       - name: Check .NET SDK
         run: |
           dotnet --list-sdks
@@ -63,7 +67,7 @@ jobs:
 
       - name: Test report (prikaz u PR-u / Checks)
         if: always()
-        uses: dorny/test-reporter@v2
+        uses: dorny/test-reporter@v3
         with:
           name: Test rezultati
           path: TestResults/*.trx
