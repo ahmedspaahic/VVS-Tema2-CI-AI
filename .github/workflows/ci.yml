@@ -29,7 +29,12 @@ jobs:
       - name: Setup .NET (verzija iz global.json)
         uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '10.0.405'
+
+      - name: Check .NET SDK
+        run: |
+          dotnet --list-sdks
+          dotnet --version
 
       - name: Restore
         run: dotnet restore TodoApi.slnx
