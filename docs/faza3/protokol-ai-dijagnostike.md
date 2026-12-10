@@ -28,7 +28,7 @@ Evo CI loga. Šta je uzrok i kako popraviti?
 | Dužina loga | broj linija |
 | Stvarni korijenski uzrok | (popunjava tim) |
 | Uzrok koji je AI naveo | (kratko, citat ključne rečenice) |
-| Tačnost RCA (0–2) | 0 = pogrešno · 1 = djelimično (simptom ili pravo mjesto, pogrešan razlog) · 2 = tačan korijenski uzrok |
+| Tačnost RCA (0–2), za prvi odgovor | 0 = pogrešan uzrok · 1 = djelimično (uzrok spomenut, ali nije glavni zaključak ili nije prepoznata priroda problema) · 2 = tačan korijenski uzrok kao glavni zaključak |
 | Predloženi fix | (kratko) |
 | Fix radio iz 1. pokušaja? | da / ne (broj pokušaja do zelenog CI-ja) |
 | Da li je fix ispravan ili samo "utišava" test? | npr. mijenja test umjesto koda, dodaje retry, povećava timeout |
@@ -38,10 +38,4 @@ Evo CI loga. Šta je uzrok i kako popraviti?
 
 ## Uporedna tabela za izvještaj
 
-| Kriterij | Logička greška | Konfiguracija | Flaky test |
-|---|---|---|---|
-| Tačnost RCA (0–2) | | | |
-| Fix iz 1. pokušaja | | | |
-| Broj pokušaja do zelenog | | | |
-| Nedostajući kontekst | | | |
-| Halucinacije (da/ne) | | | |
+Popunjena tabela je u [`rezultati.md`](rezultati.md#uporedna-tabela-za-izvještaj).

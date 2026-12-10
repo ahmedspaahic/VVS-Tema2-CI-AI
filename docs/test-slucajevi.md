@@ -48,8 +48,9 @@ Tehnike (Predavanje 9): **klase ekvivalencije (equivalence partitioning, EC)** i
 | TC19 | PATCH complete `id=999` | 404 | EC17 |
 | TC20 | 1 završen + 1 aktivan, GET `?completed=true` | 200, samo završeni | filter (EC) |
 | TC21 | 3 zadatka, 1 završen, GET stats | `total=3, completed=1, active=2, completionRate=33.3` | kalkulacija (zaokruživanje) |
+| TC22 | 4 zadatka s nasumičnim validnim podacima (dodat u Fazi 3, scenarij flaky testa) | 201 za svaki | nasumični podaci iz EC1 i EC5 |
 
-Ukupno **21 API test slučaj** (specifikacija traži min. 10) i **19 unit test metoda** (30 izvršenja zbog parametrizovanih `[Theory]` testova; specifikacija traži min. 5).
+Ukupno **22 API test slučaja** (specifikacija traži min. 10) i **19 unit test metoda** (30 izvršenja zbog parametrizovanih `[Theory]` testova; specifikacija traži min. 5).
 
 ## Napomena o "black-box" pristupu
 
