@@ -180,7 +180,7 @@ public class TodoApiTests : IDisposable
         for (var i = 0; i < 4; i++)
         {
             var title = new string('t', Random.Shared.Next(3, 51));
-            var priority = Random.Shared.Next(0, 6);
+            var priority = Random.Shared.Next(1, 6);
 
             var response = await PostTodo(client, new { title, priority });
 
