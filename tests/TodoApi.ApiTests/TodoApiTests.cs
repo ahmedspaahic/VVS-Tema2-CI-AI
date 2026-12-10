@@ -171,6 +171,23 @@ public class TodoApiTests : IDisposable
         Assert.Equal(HttpStatusCode.Conflict, response.StatusCode);
     }
 
+    [Fact]
+    public async Task TC22_PostSeveralRandomValidTodos_AllReturn201()
+    {
+        // Nasumični testni podaci: različit naslov i prioritet pri svakom pokretanju.
+        var client = CreateClient();
+
+        for (var i = 0; i < 4; i++)
+        {
+            var title = new string('t', Random.Shared.Next(3, 51));
+            var priority = Random.Shared.Next(0, 6);
+
+            var response = await PostTodo(client, new { title, priority });
+
+            Assert.Equal(HttpStatusCode.Created, response.StatusCode);
+        }
+    }
+
     // ---------- GET /api/todos/{id} ----------
 
     [Fact]
