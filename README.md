@@ -14,8 +14,9 @@ tests/TodoApi.ApiTests/      # xUnit + WebApplicationFactory, black-box API test
 .github/workflows/ci.yml     # GitHub Actions pipeline
 docs/specifikacija-api.md    # funkcionalna specifikacija (osnova za black-box testove)
 docs/test-slucajevi.md       # klase ekvivalencije, granične vrijednosti, tabela test slučajeva
-docs/branch-protection.md    # Quality Gate: uputstvo za Branch Protection
+docs/branch-protection.md    # Quality Gate: ruleset main-quality-gate
 docs/faza3/                  # protokol AI dijagnostike, rezultati i sirovi CI logovi
+docs/izvjestaj/              # izvještaj (PDF)
 ```
 
 ## Pokretanje lokalno
@@ -41,15 +42,15 @@ Konfiguracija: `Todo:MaxActiveItems` u `src/TodoApi/appsettings.json` ili env va
 
 ## CI pipeline
 
-Na svaki push i pull request prema `main` workflow:
+Workflow se pokreće na svaki pull request prema `main`, na push u `main` i ručno (`workflow_dispatch`). Job `build-and-test`:
 
-1. postavlja .NET SDK iz `global.json`,
+1. postavlja .NET SDK iz `global.json` i ispisuje izabrani SDK,
 2. radi `restore` i `build` (Release),
-3. pokreće sve unit i API testove,
+3. pokreće sve unit i API testove (30 unit izvršenja + 22 API testa),
 4. snima TRX i JUnit XML izvještaje i coverage kao artifact `test-results`,
-5. objavljuje rezultate testova kao check "Test rezultati" (vidljivo u PR-u).
+5. objavljuje tabelu rezultata u Job Summary.
 
-Job `build-and-test` je required status check za `main`, pa PR s palim testom ne može biti mergan (vidi `docs/branch-protection.md`).
+Job `build-and-test` je obavezan status check u rulesetu `main-quality-gate`, pa PR s palim testom ne može biti mergan (vidi `docs/branch-protection.md`).
 
 ## Faza 3: simulacija defekata i AI dijagnostika
 
@@ -61,3 +62,14 @@ Job `build-and-test` je required status check za `main`, pa PR s palim testom ne
 
 Postupak je u `docs/faza3/protokol-ai-dijagnostike.md`, a rezultati i uporedna tabela u `docs/faza3/rezultati.md`.
 
+Ukratko (samo sirovi log, RCA za prvi odgovor 0–2):
+
+| Scenarij | RCA | Fix iz 1. pokušaja | Pokušaja do zelenog |
+|---|---|---|---|
+| 1 – logička greška | 2 | da | 1 |
+| 2 – konfiguracija | 1 | ne | 2 |
+| 3 – flaky test | 1 | ne (uveo novi defekt) | 2 (druga sesija) |
+
+## Izvještaj
+
+[`docs/izvjestaj/VVS-Tema2-izvjestaj.pdf`](docs/izvjestaj/VVS-Tema2-izvjestaj.pdf)

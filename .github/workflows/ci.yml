@@ -1,5 +1,5 @@
 # CI pipeline: build + svi testovi + izvještaj. Job "build-and-test" je "required status check"
-# u Branch Protection pravilu za main (vidi docs/branch-protection.md), pa pad bilo kojeg testa blokira merge.
+# u rulesetu main-quality-gate za main (vidi docs/branch-protection.md), pa pad bilo kojeg testa blokira merge.
 name: CI
 
 on:
