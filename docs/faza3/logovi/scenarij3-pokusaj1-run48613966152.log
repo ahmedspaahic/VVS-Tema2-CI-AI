@@ -1,0 +1,681 @@
+﻿2026-12-10T18:15:13.9834298Z Current runner version: '2.338.2'
+2026-12-10T18:15:13.9854318Z ##[group]Runner Image Provisioner
+2026-12-10T18:15:13.9854987Z Hosted Compute Agent
+2026-12-10T18:15:13.9855492Z Version: 20261207.648
+2026-12-10T18:15:13.9855936Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-10T18:15:13.9856501Z Build Date: 2026-12-07T12:11:09Z
+2026-12-10T18:15:13.9856974Z Worker ID: {89c086bc-0486-4a88-8500-7e7bbe7c3841}
+2026-12-10T18:15:13.9857457Z Region: us-west-2
+2026-12-10T18:15:13.9857886Z Cloud: AWS
+2026-12-10T18:15:13.9858268Z ##[endgroup]
+2026-12-10T18:15:13.9859532Z ##[group]Operating System
+2026-12-10T18:15:13.9859972Z Ubuntu
+2026-12-10T18:15:13.9860327Z 26.04.1
+2026-12-10T18:15:13.9860714Z LTS
+2026-12-10T18:15:13.9861070Z ##[endgroup]
+2026-12-10T18:15:13.9861476Z ##[group]Runner Image
+2026-12-10T18:15:13.9861907Z Image: ubuntu-26.04
+2026-12-10T18:15:13.9862294Z Version: 20261207.23.1
+2026-12-10T18:15:13.9863238Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261207.23/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-10T18:15:13.9864334Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261207.23
+2026-12-10T18:15:13.9865006Z ##[endgroup]
+2026-12-10T18:15:13.9865917Z ##[group]GITHUB_TOKEN Permissions
+2026-12-10T18:15:13.9867506Z Checks: write
+2026-12-10T18:15:13.9867905Z Contents: read
+2026-12-10T18:15:13.9868505Z Metadata: read
+2026-12-10T18:15:13.9868969Z PullRequests: write
+2026-12-10T18:15:13.9869423Z ##[endgroup]
+2026-12-10T18:15:13.9871113Z Secret source: Actions
+2026-12-10T18:15:13.9871754Z Cache mode: write
+2026-12-10T18:15:13.9872290Z Prepare workflow directory
+2026-12-10T18:15:14.0145465Z Prepare all required actions
+2026-12-10T18:15:14.0198903Z Getting action download info
+2026-12-10T18:15:14.5207708Z Download action repository 'actions/checkout@v6' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+2026-12-10T18:15:15.3751431Z Download action repository 'actions/setup-dotnet@v5' (SHA:26b0ec14cb23fa6904739307f278c14f94c95bf1)
+2026-12-10T18:15:15.7829844Z Download action repository 'actions/upload-artifact@v6' (SHA:b7c566a772e6b6bfb58ed0dc250532a479d7789f)
+2026-12-10T18:15:15.9634609Z Download action repository 'dorny/test-reporter@v2' (SHA:df6247429542221bc30d46a036ee47af1102c451)
+2026-12-10T18:15:16.3397294Z Complete job name: build-and-test
+2026-12-10T18:15:16.4004491Z ##[group]Run actions/checkout@v6
+2026-12-10T18:15:16.4004992Z with:
+2026-12-10T18:15:16.4005393Z   repository: ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T18:15:16.4007518Z   token: ***
+2026-12-10T18:15:16.4007776Z   ssh-strict: true
+2026-12-10T18:15:16.4008079Z   ssh-user: git
+2026-12-10T18:15:16.4008528Z   persist-credentials: true
+2026-12-10T18:15:16.4008835Z   clean: true
+2026-12-10T18:15:16.4009126Z   sparse-checkout-cone-mode: true
+2026-12-10T18:15:16.4009429Z   fetch-depth: 1
+2026-12-10T18:15:16.4009702Z   fetch-tags: false
+2026-12-10T18:15:16.4009981Z   show-progress: true
+2026-12-10T18:15:16.4010254Z   lfs: false
+2026-12-10T18:15:16.4010495Z   submodules: false
+2026-12-10T18:15:16.4010791Z   set-safe-directory: true
+2026-12-10T18:15:16.4011118Z   allow-unsafe-pr-checkout: false
+2026-12-10T18:15:16.4011586Z env:
+2026-12-10T18:15:16.4011827Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:16.4012104Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:16.4012400Z ##[endgroup]
+2026-12-10T18:15:19.5432965Z Syncing repository: ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T18:15:19.5434581Z ##[group]Getting Git version info
+2026-12-10T18:15:19.5435129Z Working directory is '/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI'
+2026-12-10T18:15:19.5435803Z [command]/usr/bin/git version
+2026-12-10T18:15:19.5443468Z git version 2.56.1
+2026-12-10T18:15:19.5458246Z ##[endgroup]
+2026-12-10T18:15:19.5469909Z Temporarily overriding HOME='/home/runner/work/_temp/54de35f1-59a8-4c8f-95ab-9658556af707' before making global git config changes
+2026-12-10T18:15:19.5470834Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-10T18:15:19.5474413Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI
+2026-12-10T18:15:19.5935840Z Deleting the contents of '/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI'
+2026-12-10T18:15:19.5947575Z ##[group]Determining repository object format
+2026-12-10T18:15:19.5949184Z ##[endgroup]
+2026-12-10T18:15:19.5949872Z ##[group]Initializing the repository
+2026-12-10T18:15:19.5956987Z [command]/usr/bin/git init /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI
+2026-12-10T18:15:19.6366253Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-10T18:15:19.6366966Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-10T18:15:19.6367398Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-10T18:15:19.6367731Z hint: call:
+2026-12-10T18:15:19.6367910Z hint:
+2026-12-10T18:15:19.6368157Z hint: 	git config --global init.defaultBranch <name>
+2026-12-10T18:15:19.6368524Z hint:
+2026-12-10T18:15:19.6368779Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-10T18:15:19.6369248Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-10T18:15:19.6369555Z hint:
+2026-12-10T18:15:19.6369772Z hint: 	git branch -m <name>
+2026-12-10T18:15:19.6369993Z hint:
+2026-12-10T18:15:19.6370264Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-10T18:15:19.6393240Z Initialized empty Git repository in /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/
+2026-12-10T18:15:19.6402479Z [command]/usr/bin/git remote add origin https://github.com/ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T18:15:19.6470662Z ##[endgroup]
+2026-12-10T18:15:19.6471187Z ##[group]Disabling automatic garbage collection
+2026-12-10T18:15:19.6474419Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-10T18:15:19.6498844Z ##[endgroup]
+2026-12-10T18:15:19.6499296Z ##[group]Setting up auth
+2026-12-10T18:15:19.6499660Z Removing SSH command configuration
+2026-12-10T18:15:19.6504881Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-10T18:15:19.6528716Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-10T18:15:20.0129281Z Removing HTTP extra header
+2026-12-10T18:15:20.0134604Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-10T18:15:20.0152900Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-10T18:15:20.0343188Z Removing includeIf entries pointing to credentials config files
+2026-12-10T18:15:20.0348944Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-10T18:15:20.0373288Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-10T18:15:20.0558434Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-10T18:15:20.0584376Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:20.0605990Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:20.0640196Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:20.0679816Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:20.0682523Z ##[endgroup]
+2026-12-10T18:15:20.0682926Z ##[group]Fetching the repository
+2026-12-10T18:15:20.0685109Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +905553438cb52185531118867cb7ddaa4a1ef908:refs/remotes/pull/3/merge
+2026-12-10T18:15:20.4383881Z From https://github.com/ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T18:15:20.4384332Z  * [new ref]         905553438cb52185531118867cb7ddaa4a1ef908 -> pull/3/merge
+2026-12-10T18:15:20.4390432Z ##[endgroup]
+2026-12-10T18:15:20.4390897Z ##[group]Determining the checkout info
+2026-12-10T18:15:20.4391321Z ##[endgroup]
+2026-12-10T18:15:20.4395646Z [command]/usr/bin/git sparse-checkout disable
+2026-12-10T18:15:20.4457352Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-10T18:15:20.4480206Z ##[group]Checking out the ref
+2026-12-10T18:15:20.4483705Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/3/merge
+2026-12-10T18:15:20.4555359Z Note: switching to 'refs/remotes/pull/3/merge'.
+2026-12-10T18:15:20.4555711Z 
+2026-12-10T18:15:20.4555938Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-10T18:15:20.4556467Z changes and commit them, and you can discard any commits you make in this
+2026-12-10T18:15:20.4556949Z state without impacting any branches by switching back to a branch.
+2026-12-10T18:15:20.4557230Z 
+2026-12-10T18:15:20.4557448Z If you want to create a new branch to retain commits you create, you may
+2026-12-10T18:15:20.4557923Z do so (now or later) by using -c with the switch command. Example:
+2026-12-10T18:15:20.4558184Z 
+2026-12-10T18:15:20.4558469Z   git switch -c <new-branch-name>
+2026-12-10T18:15:20.4558942Z 
+2026-12-10T18:15:20.4559190Z Or undo this operation with:
+2026-12-10T18:15:20.4559430Z 
+2026-12-10T18:15:20.4559541Z   git switch -
+2026-12-10T18:15:20.4559683Z 
+2026-12-10T18:15:20.4559953Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-10T18:15:20.4560268Z 
+2026-12-10T18:15:20.4560647Z HEAD is now at 9055534 Merge 184d01b5fa174b4ffe8fe42937cce4ead838d4f2 into c55086df53490b704e8cd9bfd21ccd569b01bf29
+2026-12-10T18:15:20.4569360Z ##[endgroup]
+2026-12-10T18:15:20.4613312Z [command]/usr/bin/git log -1 --format=%H
+2026-12-10T18:15:20.4631183Z 905553438cb52185531118867cb7ddaa4a1ef908
+2026-12-10T18:15:20.4815112Z ##[group]Run actions/setup-dotnet@v5
+2026-12-10T18:15:20.4815335Z with:
+2026-12-10T18:15:20.4815492Z   dotnet-version: 10.0.405
+2026-12-10T18:15:20.4815686Z   cache: false
+2026-12-10T18:15:20.4815831Z env:
+2026-12-10T18:15:20.4815979Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:20.4816159Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:20.4816352Z ##[endgroup]
+2026-12-10T18:15:20.6351163Z [command]/home/runner/work/_actions/actions/setup-dotnet/v5/externals/install-dotnet.sh --skip-non-versioned-files --runtime dotnet --channel LTS
+2026-12-10T18:15:21.1158315Z dotnet-install: Attempting to download using aka.ms link https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz
+2026-12-10T18:15:21.7702612Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz size is 36689690 bytes.
+2026-12-10T18:15:21.7703618Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz
+2026-12-10T18:15:22.1654413Z dotnet-install: Downloaded file size is 36689690 bytes.
+2026-12-10T18:15:22.1654940Z dotnet-install: The remote and local file sizes are equal.
+2026-12-10T18:15:22.1806670Z dotnet-install: Installed version is 10.0.16
+2026-12-10T18:15:22.1874237Z dotnet-install: Adding to current process PATH: `/usr/share/dotnet`. Note: This change will be visible only when sourcing script.
+2026-12-10T18:15:22.1874804Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-12-10T18:15:22.1875944Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-12-10T18:15:22.1876607Z dotnet-install: Installation finished successfully.
+2026-12-10T18:15:22.1893971Z [command]/home/runner/work/_actions/actions/setup-dotnet/v5/externals/install-dotnet.sh --skip-non-versioned-files --version 10.0.405
+2026-12-10T18:15:23.0713560Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz
+2026-12-10T18:15:25.4834667Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz size is 243163691 bytes.
+2026-12-10T18:15:25.4835609Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz
+2026-12-10T18:15:28.2571340Z dotnet-install: Downloaded file size is 243163691 bytes.
+2026-12-10T18:15:28.2571743Z dotnet-install: The remote and local file sizes are equal.
+2026-12-10T18:15:28.3641665Z dotnet-install: Installed version is 10.0.405
+2026-12-10T18:15:28.3717389Z dotnet-install: Adding to current process PATH: `/usr/share/dotnet`. Note: This change will be visible only when sourcing script.
+2026-12-10T18:15:28.3718143Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-12-10T18:15:28.3719375Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-12-10T18:15:28.3720123Z dotnet-install: Installation finished successfully.
+2026-12-10T18:15:28.3840174Z ##[group]Run dotnet --list-sdks
+2026-12-10T18:15:28.3840539Z [36;1mdotnet --list-sdks[0m
+2026-12-10T18:15:28.3840740Z [36;1mdotnet --version[0m
+2026-12-10T18:15:28.6248015Z shell: /usr/bin/bash -e {0}
+2026-12-10T18:15:28.6248525Z env:
+2026-12-10T18:15:28.6248724Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:28.6248916Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:28.6249122Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T18:15:28.6249308Z ##[endgroup]
+2026-12-10T18:15:29.7362258Z 8.0.134 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7362606Z 8.0.206 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7362802Z 8.0.319 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7362990Z 8.0.428 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7363170Z 9.0.124 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7363507Z 9.0.205 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7363709Z 9.0.321 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7363900Z 10.0.115 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7364218Z 10.0.204 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7364415Z 10.0.303 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7364603Z 10.0.404 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7364789Z 10.0.405 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.7364980Z 11.0.100 [/usr/share/dotnet/sdk]
+2026-12-10T18:15:29.8109437Z 10.0.405
+2026-12-10T18:15:29.8161444Z ##[group]Run dotnet restore TodoApi.slnx
+2026-12-10T18:15:29.8161743Z [36;1mdotnet restore TodoApi.slnx[0m
+2026-12-10T18:15:29.8177456Z shell: /usr/bin/bash -e {0}
+2026-12-10T18:15:29.8177663Z env:
+2026-12-10T18:15:29.8177817Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:29.8177993Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:29.8178196Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T18:15:29.8178696Z ##[endgroup]
+2026-12-10T18:15:31.2847515Z   Determining projects to restore...
+2026-12-10T18:15:31.8920448Z   Restored /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi/TodoApi.csproj (in 76 ms).
+2026-12-10T18:15:33.7049916Z   Restored /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.UnitTests/TodoApi.UnitTests.csproj (in 1.91 sec).
+2026-12-10T18:15:33.7057455Z   Restored /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/TodoApi.ApiTests.csproj (in 1.91 sec).
+2026-12-10T18:15:33.7400669Z ##[group]Run dotnet build TodoApi.slnx --no-restore --configuration Release
+2026-12-10T18:15:33.7401159Z [36;1mdotnet build TodoApi.slnx --no-restore --configuration Release[0m
+2026-12-10T18:15:33.7418286Z shell: /usr/bin/bash -e {0}
+2026-12-10T18:15:33.7418692Z env:
+2026-12-10T18:15:33.7418877Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:33.7419059Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:33.7419287Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T18:15:33.7419486Z ##[endgroup]
+2026-12-10T18:15:36.5424770Z   TodoApi -> /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi/bin/Release/net10.0/TodoApi.dll
+2026-12-10T18:15:37.1592362Z   TodoApi.UnitTests -> /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.UnitTests/bin/Release/net10.0/TodoApi.UnitTests.dll
+2026-12-10T18:15:37.2706042Z   TodoApi.ApiTests -> /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/bin/Release/net10.0/TodoApi.ApiTests.dll
+2026-12-10T18:15:37.3152598Z 
+2026-12-10T18:15:37.3157426Z Build succeeded.
+2026-12-10T18:15:37.3157831Z     0 Warning(s)
+2026-12-10T18:15:37.3158024Z     0 Error(s)
+2026-12-10T18:15:37.3159536Z 
+2026-12-10T18:15:37.3159723Z Time Elapsed 00:00:03.44
+2026-12-10T18:15:37.3303407Z ##[group]Run dotnet test TodoApi.slnx --no-build --configuration Release --results-directory TestResults --logger "trx" --logger "junit;LogFileName={assembly}.junit.xml" --logger "console;verbosity=normal" --collect "XPlat Code Coverage"
+2026-12-10T18:15:37.3304508Z [36;1mdotnet test TodoApi.slnx --no-build --configuration Release --results-directory TestResults --logger "trx" --logger "junit;LogFileName={assembly}.junit.xml" --logger "console;verbosity=normal" --collect "XPlat Code Coverage"[0m
+2026-12-10T18:15:37.3322799Z shell: /usr/bin/bash -e {0}
+2026-12-10T18:15:37.3322993Z env:
+2026-12-10T18:15:37.3323143Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:37.3323322Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:37.3323522Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T18:15:37.3323698Z ##[endgroup]
+2026-12-10T18:15:38.3776621Z Test run for /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.UnitTests/bin/Release/net10.0/TodoApi.UnitTests.dll (.NETCoreApp,Version=v10.0)
+2026-12-10T18:15:38.5050360Z Test run for /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/bin/Release/net10.0/TodoApi.ApiTests.dll (.NETCoreApp,Version=v10.0)
+2026-12-10T18:15:38.6058522Z A total of 1 test files matched the specified pattern.
+2026-12-10T18:15:38.8010041Z A total of 1 test files matched the specified pattern.
+2026-12-10T18:15:39.5515842Z [xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.16)
+2026-12-10T18:15:39.6142269Z [xUnit.net 00:00:00.08]   Discovering: TodoApi.UnitTests
+2026-12-10T18:15:39.6175363Z [xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.16)
+2026-12-10T18:15:39.6613855Z [xUnit.net 00:00:00.12]   Discovered:  TodoApi.UnitTests
+2026-12-10T18:15:39.6800588Z [xUnit.net 00:00:00.07]   Discovering: TodoApi.ApiTests
+2026-12-10T18:15:39.6842349Z [xUnit.net 00:00:00.15]   Starting:    TodoApi.UnitTests
+2026-12-10T18:15:39.7340001Z [xUnit.net 00:00:00.13]   Discovered:  TodoApi.ApiTests
+2026-12-10T18:15:39.7700111Z [xUnit.net 00:00:00.16]   Starting:    TodoApi.ApiTests
+2026-12-10T18:15:39.8650587Z   Passed TodoApi.UnitTests.TodoServiceTests.Create_TitleWithSpaces_StoresTrimmedTitle [5 ms]
+2026-12-10T18:15:39.8680703Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_DueDateRelativeToToday_ReturnsExpectedResult(daysFromToday: 0, expectError: False) [13 ms]
+2026-12-10T18:15:39.8686267Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_DueDateRelativeToToday_ReturnsExpectedResult(daysFromToday: -1, expectError: True) [< 1 ms]
+2026-12-10T18:15:39.8687874Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_DueDateRelativeToToday_ReturnsExpectedResult(daysFromToday: 1, expectError: False) [< 1 ms]
+2026-12-10T18:15:39.8689312Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleLengthOutOfBounds_ReturnsTitleError(length: 51) [< 1 ms]
+2026-12-10T18:15:39.8690826Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleLengthOutOfBounds_ReturnsTitleError(length: 2) [< 1 ms]
+2026-12-10T18:15:39.8691976Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 0, expectError: True) [< 1 ms]
+2026-12-10T18:15:39.8693160Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 6, expectError: True) [< 1 ms]
+2026-12-10T18:15:39.8694176Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 1, expectError: False) [< 1 ms]
+2026-12-10T18:15:39.8695331Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 5, expectError: False) [< 1 ms]
+2026-12-10T18:15:39.8696427Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleWithSurroundingSpaces_IsTrimmedBeforeLengthCheck [< 1 ms]
+2026-12-10T18:15:39.8697423Z   Passed TodoApi.UnitTests.TodoServiceTests.Create_ActiveLimitReached_ReturnsLimitReached [4 ms]
+2026-12-10T18:15:39.8698925Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 50) [2 ms]
+2026-12-10T18:15:39.8700068Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 4) [< 1 ms]
+2026-12-10T18:15:39.8701158Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 49) [< 1 ms]
+2026-12-10T18:15:39.8739659Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 3) [< 1 ms]
+2026-12-10T18:15:39.8740776Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_PriorityMissing_ReturnsPriorityError [< 1 ms]
+2026-12-10T18:15:39.8769596Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleMissingOrWhitespace_ReturnsTitleError(title: null) [< 1 ms]
+2026-12-10T18:15:39.8798891Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleMissingOrWhitespace_ReturnsTitleError(title: "") [< 1 ms]
+2026-12-10T18:15:39.8829423Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_TitleMissingOrWhitespace_ReturnsTitleError(title: "    ") [< 1 ms]
+2026-12-10T18:15:39.8848031Z   Passed TodoApi.UnitTests.TodoValidatorTests.Validate_ValidRequest_ReturnsNoErrors [1 ms]
+2026-12-10T18:15:39.8879354Z   Passed TodoApi.UnitTests.TodoServiceTests.GetAll_FilterCompleted_ReturnsOnlyMatchingItems [6 ms]
+2026-12-10T18:15:39.8919248Z   Passed TodoApi.UnitTests.TodoServiceTests.Complete_UnknownId_ReturnsNotFound [3 ms]
+2026-12-10T18:15:39.8949198Z   Passed TodoApi.UnitTests.TodoServiceTests.GetStats_EmptyList_ReturnsZeroRate [5 ms]
+2026-12-10T18:15:39.8960184Z   Passed TodoApi.UnitTests.TodoServiceTests.Complete_AlreadyCompletedItem_ReturnsAlreadyCompleted [< 1 ms]
+2026-12-10T18:15:39.8989127Z [xUnit.net 00:00:00.29]   Finished:    TodoApi.UnitTests
+2026-12-10T18:15:39.9149718Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:39.9175622Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:39.9176352Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:39.9199392Z       Hosting environment: Testing
+2026-12-10T18:15:39.9220635Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:39.9221546Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.0417059Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.0440101Z       Application is shutting down...
+2026-12-10T18:15:40.0678700Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.0699980Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.0719540Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.0720032Z       Hosting environment: Testing
+2026-12-10T18:15:40.0720425Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.0720883Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.0883824Z   Passed TodoApi.UnitTests.TodoServiceTests.GetStats_OneOfThreeCompleted_ReturnsRateRoundedToOneDecimal [10 ms]
+2026-12-10T18:15:40.0886609Z   Passed TodoApi.UnitTests.TodoServiceTests.Create_InvalidRequest_ReturnsInvalidAndDoesNotStore [< 1 ms]
+2026-12-10T18:15:40.0887774Z   Passed TodoApi.UnitTests.TodoServiceTests.Complete_ActiveItem_SetsCompletedAtFromTimeProvider [5 ms]
+2026-12-10T18:15:40.0888904Z   Passed TodoApi.UnitTests.TodoServiceTests.Create_ValidRequest_AssignsIncrementingIds [< 1 ms]
+2026-12-10T18:15:40.0889902Z   Passed TodoApi.UnitTests.TodoServiceTests.Create_CompletedItemsDoNotCountTowardLimit_ReturnsCreated [< 1 ms]
+2026-12-10T18:15:40.1099771Z Results File: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/TestResults/_ip-10-0-129-231_2026-12-10_18_15_39_net10.0.trx
+2026-12-10T18:15:40.1112445Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1113425Z       Application is shutting down...
+2026-12-10T18:15:40.1172552Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1199188Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.1229112Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1259047Z       Hosting environment: Testing
+2026-12-10T18:15:40.1260021Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1283639Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.1284668Z Results File: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/TestResults/TodoApi.UnitTests.junit.xml
+2026-12-10T18:15:40.1285141Z 
+2026-12-10T18:15:40.1285414Z Test Run Successful.
+2026-12-10T18:15:40.1285684Z Total tests: 30
+2026-12-10T18:15:40.1285968Z      Passed: 30
+2026-12-10T18:15:40.1286211Z  Total time: 1.4919 Seconds
+2026-12-10T18:15:40.1350805Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1359149Z       Application is shutting down...
+2026-12-10T18:15:40.1492176Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1500985Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.1519228Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1549256Z       Hosting environment: Testing
+2026-12-10T18:15:40.1549901Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1573386Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.1599240Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1619188Z       Application is shutting down...
+2026-12-10T18:15:40.1650649Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1651305Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.1651800Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1652205Z       Hosting environment: Testing
+2026-12-10T18:15:40.1652607Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1653195Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.1827781Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1828212Z       Application is shutting down...
+2026-12-10T18:15:40.1879438Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1880093Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.1880594Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1881550Z       Hosting environment: Testing
+2026-12-10T18:15:40.1881949Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1882456Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.1970586Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1971020Z       Application is shutting down...
+2026-12-10T18:15:40.1996871Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1997353Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.1997827Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1998126Z       Hosting environment: Testing
+2026-12-10T18:15:40.1998651Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.1999090Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.2099102Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2099805Z       Application is shutting down...
+2026-12-10T18:15:40.2122552Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2123237Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.2123693Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2124266Z       Hosting environment: Testing
+2026-12-10T18:15:40.2124726Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2125177Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.2221536Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2222167Z       Application is shutting down...
+2026-12-10T18:15:40.2259873Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2260510Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.2261175Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2261685Z       Hosting environment: Testing
+2026-12-10T18:15:40.2262213Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2262871Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.2353522Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2354336Z       Application is shutting down...
+2026-12-10T18:15:40.2389550Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2393354Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.2393932Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2394353Z       Hosting environment: Testing
+2026-12-10T18:15:40.2394797Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2395360Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.2564617Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2565592Z       Application is shutting down...
+2026-12-10T18:15:40.2620746Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2639514Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.2640177Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2640627Z       Hosting environment: Testing
+2026-12-10T18:15:40.2640923Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2641381Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.2787252Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2794788Z       Application is shutting down...
+2026-12-10T18:15:40.2832299Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2836782Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.2837340Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2837775Z       Hosting environment: Testing
+2026-12-10T18:15:40.2838212Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.2839044Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.3073105Z   Passed TodoApi.ApiTests.TodoApiTests.TC09_PostMissingTitle_Returns400WithTitleError [239 ms]
+2026-12-10T18:15:40.3086935Z   Passed TodoApi.ApiTests.TodoApiTests.TC15_GetExistingTodo_Returns200WithSameTodo [59 ms]
+2026-12-10T18:15:40.3087995Z   Passed TodoApi.ApiTests.TodoApiTests.TC10_TC11_PostPriorityOutOfRange_Returns400WithPriorityError(priority: 6) [24 ms]
+2026-12-10T18:15:40.3089193Z   Passed TodoApi.ApiTests.TodoApiTests.TC10_TC11_PostPriorityOutOfRange_Returns400WithPriorityError(priority: 0) [24 ms]
+2026-12-10T18:15:40.3090213Z   Passed TodoApi.ApiTests.TodoApiTests.TC17_CompleteActiveTodo_Returns200AndMarksCompleted [21 ms]
+2026-12-10T18:15:40.3091560Z   Passed TodoApi.ApiTests.TodoApiTests.TC13_PostMalformedJson_Returns400 [14 ms]
+2026-12-10T18:15:40.3092155Z   Passed TodoApi.ApiTests.TodoApiTests.TC02_TC03_PostTitleAtLengthBoundary_Returns201(length: 3) [12 ms]
+2026-12-10T18:15:40.3092865Z   Passed TodoApi.ApiTests.TodoApiTests.TC02_TC03_PostTitleAtLengthBoundary_Returns201(length: 50) [13 ms]
+2026-12-10T18:15:40.3093518Z   Passed TodoApi.ApiTests.TodoApiTests.TC01_PostValidTodo_Returns201WithLocationAndBody [12 ms]
+2026-12-10T18:15:40.3094280Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3094552Z       Application is shutting down...
+2026-12-10T18:15:40.3094831Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3095133Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.3095415Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3095689Z       Hosting environment: Testing
+2026-12-10T18:15:40.3095981Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3096410Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.3104988Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3105751Z       Application is shutting down...
+2026-12-10T18:15:40.3141679Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3142527Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.3142914Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3143319Z       Hosting environment: Testing
+2026-12-10T18:15:40.3143626Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3144044Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.3248036Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3258771Z       Application is shutting down...
+2026-12-10T18:15:40.3284898Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3285612Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.3300643Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3301132Z       Hosting environment: Testing
+2026-12-10T18:15:40.3302350Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3302829Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.3460299Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3462358Z       Application is shutting down...
+2026-12-10T18:15:40.3649672Z [xUnit.net 00:00:00.75]     TodoApi.ApiTests.TodoApiTests.TC22_PostSeveralRandomValidTodos_AllReturn201 [FAIL]
+2026-12-10T18:15:40.3650394Z [xUnit.net 00:00:00.75]       Assert.Equal() Failure: Values differ
+2026-12-10T18:15:40.3676666Z [xUnit.net 00:00:00.75]       Expected: Created
+2026-12-10T18:15:40.3699286Z [xUnit.net 00:00:00.75]       Actual:   BadRequest
+2026-12-10T18:15:40.3729223Z [xUnit.net 00:00:00.75]       Stack Trace:
+2026-12-10T18:15:40.3744096Z [xUnit.net 00:00:00.76]         /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/TodoApiTests.cs(199,0): at TodoApi.ApiTests.TodoApiTests.TC22_PostSeveralRandomValidTodos_AllReturn201()
+2026-12-10T18:15:40.3745381Z [xUnit.net 00:00:00.76]         --- End of stack trace from previous location ---
+2026-12-10T18:15:40.3745886Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3746316Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.3746764Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3747146Z       Hosting environment: Testing
+2026-12-10T18:15:40.3747541Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3748098Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.3804331Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3804885Z       Application is shutting down...
+2026-12-10T18:15:40.3869375Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3870092Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.3873220Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3873783Z       Hosting environment: Testing
+2026-12-10T18:15:40.3874210Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3874762Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.3934896Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3935561Z       Application is shutting down...
+2026-12-10T18:15:40.3999291Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.3999901Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.4000306Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4001198Z       Hosting environment: Testing
+2026-12-10T18:15:40.4001564Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4002870Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.4090261Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4091144Z       Application is shutting down...
+2026-12-10T18:15:40.4119066Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4119682Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.4149319Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4159654Z       Hosting environment: Testing
+2026-12-10T18:15:40.4160184Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4161162Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.4161966Z   Passed TodoApi.ApiTests.TodoApiTests.TC21_GetStatsOneOfThreeCompleted_ReturnsCompletionRate33Point3 [20 ms]
+2026-12-10T18:15:40.4162818Z   Passed TodoApi.ApiTests.TodoApiTests.TC06_PostDueDateToday_Returns201 [21 ms]
+2026-12-10T18:15:40.4164262Z   Passed TodoApi.ApiTests.TodoApiTests.TC04_TC05_PostPriorityAtBoundary_Returns201(priority: 1) [16 ms]
+2026-12-10T18:15:40.4165066Z   Passed TodoApi.ApiTests.TodoApiTests.TC04_TC05_PostPriorityAtBoundary_Returns201(priority: 5) [15 ms]
+2026-12-10T18:15:40.4165707Z   Passed TodoApi.ApiTests.TodoApiTests.TC14_PostWhenActiveLimitReached_Returns409 [13 ms]
+2026-12-10T18:15:40.4166381Z   Failed TodoApi.ApiTests.TodoApiTests.TC22_PostSeveralRandomValidTodos_AllReturn201 [17 ms]
+2026-12-10T18:15:40.4166838Z   Error Message:
+2026-12-10T18:15:40.4167110Z    Assert.Equal() Failure: Values differ
+2026-12-10T18:15:40.4167396Z Expected: Created
+2026-12-10T18:15:40.4167630Z Actual:   BadRequest
+2026-12-10T18:15:40.4167846Z   Stack Trace:
+2026-12-10T18:15:40.4168905Z      at TodoApi.ApiTests.TodoApiTests.TC22_PostSeveralRandomValidTodos_AllReturn201() in /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/TodoApiTests.cs:line 199
+2026-12-10T18:15:40.4169780Z --- End of stack trace from previous location ---
+2026-12-10T18:15:40.4170470Z   Passed TodoApi.ApiTests.TodoApiTests.TC07_TC08_PostTitleOutsideLengthBounds_Returns400WithTitleError(length: 51) [29 ms]
+2026-12-10T18:15:40.4171478Z   Passed TodoApi.ApiTests.TodoApiTests.TC07_TC08_PostTitleOutsideLengthBounds_Returns400WithTitleError(length: 2) [12 ms]
+2026-12-10T18:15:40.4172310Z   Passed TodoApi.ApiTests.TodoApiTests.TC19_CompleteNonExistingTodo_Returns404 [13 ms]
+2026-12-10T18:15:40.4291455Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4292022Z       Application is shutting down...
+2026-12-10T18:15:40.4329868Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4359652Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.4379328Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4379788Z       Hosting environment: Testing
+2026-12-10T18:15:40.4380200Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4380694Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.4451827Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4452215Z       Application is shutting down...
+2026-12-10T18:15:40.4480525Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4481013Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.4481421Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4481779Z       Hosting environment: Testing
+2026-12-10T18:15:40.4482111Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4482602Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.4569203Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4569952Z       Application is shutting down...
+2026-12-10T18:15:40.4602657Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4603263Z       Application started. Press Ctrl+C to shut down.
+2026-12-10T18:15:40.4603830Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4604808Z       Hosting environment: Testing
+2026-12-10T18:15:40.4605216Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4605800Z       Content root path: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi
+2026-12-10T18:15:40.4959495Z info: Microsoft.Hosting.Lifetime[0]
+2026-12-10T18:15:40.4964870Z       Application is shutting down...
+2026-12-10T18:15:40.5013320Z [xUnit.net 00:00:00.90]   Finished:    TodoApi.ApiTests
+2026-12-10T18:15:40.7324520Z   Passed TodoApi.ApiTests.TodoApiTests.TC20_GetTodosFilteredByCompleted_ReturnsOnlyCompleted [21 ms]
+2026-12-10T18:15:40.7325553Z   Passed TodoApi.ApiTests.TodoApiTests.TC18_CompleteAlreadyCompletedTodo_Returns409 [14 ms]
+2026-12-10T18:15:40.7332025Z   Passed TodoApi.ApiTests.TodoApiTests.TC12_PostDueDateYesterday_Returns400WithDueDateError [12 ms]
+2026-12-10T18:15:40.7335542Z   Passed TodoApi.ApiTests.TodoApiTests.TC16_GetNonExistingTodo_Returns404 [38 ms]
+2026-12-10T18:15:40.7525030Z Results File: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/TestResults/_ip-10-0-129-231_2026-12-10_18_15_40_net10.0.trx
+2026-12-10T18:15:40.7618259Z Results File: /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/TestResults/TodoApi.ApiTests.junit.xml
+2026-12-10T18:15:40.7618811Z 
+2026-12-10T18:15:40.7652298Z Test Run Failed.
+2026-12-10T18:15:40.7652510Z Total tests: 22
+2026-12-10T18:15:40.7652830Z      Passed: 21
+2026-12-10T18:15:40.7653237Z      Failed: 1
+2026-12-10T18:15:40.7654039Z  Total time: 1.9423 Seconds
+2026-12-10T18:15:40.9364399Z 
+2026-12-10T18:15:40.9368045Z Attachments:
+2026-12-10T18:15:40.9369169Z   /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/TestResults/4917b00a-cd84-47b2-82d7-e90176724814/coverage.cobertura.xml
+2026-12-10T18:15:40.9370170Z   /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/TestResults/06bd8620-3665-4f87-b04a-63573dec6f8d/coverage.cobertura.xml
+2026-12-10T18:15:40.9676582Z ##[error]Process completed with exit code 1.
+2026-12-10T18:15:40.9767323Z ##[group]Run actions/upload-artifact@v6
+2026-12-10T18:15:40.9767823Z with:
+2026-12-10T18:15:40.9768118Z   name: test-results
+2026-12-10T18:15:40.9768665Z   path: TestResults/
+2026-12-10T18:15:40.9768997Z   if-no-files-found: warn
+2026-12-10T18:15:40.9769360Z   compression-level: 6
+2026-12-10T18:15:40.9769740Z   overwrite: false
+2026-12-10T18:15:40.9770059Z   include-hidden-files: false
+2026-12-10T18:15:40.9770411Z env:
+2026-12-10T18:15:40.9770703Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:40.9771039Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:40.9771452Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T18:15:40.9771793Z ##[endgroup]
+2026-12-10T18:15:41.1074830Z With the provided path, there will be 8 files uploaded
+2026-12-10T18:15:41.1079031Z Artifact name is valid!
+2026-12-10T18:15:41.1079649Z Root directory input is valid!
+2026-12-10T18:15:41.6882159Z Beginning upload of artifact content to blob storage
+2026-12-10T18:15:42.4204527Z Uploaded bytes 21902
+2026-12-10T18:15:42.5125893Z Finished uploading artifact content to blob storage!
+2026-12-10T18:15:42.5126772Z SHA256 digest of uploaded artifact zip is 6fd866bfb90d06d1ffb9e301a048d6269c43e682482e0e65cc369205c684ca7c
+2026-12-10T18:15:42.5127287Z Finalizing artifact upload
+2026-12-10T18:15:43.1074875Z Artifact test-results.zip successfully finalized. Artifact ID 16436683242
+2026-12-10T18:15:43.1075446Z Artifact test-results has been successfully uploaded! Final size is 21902 bytes. Artifact ID is 16436683242
+2026-12-10T18:15:43.1077553Z Artifact download URL: https://github.com/ahmedspaahic/VVS-Tema2-CI-AI/actions/runs/48613966152/artifacts/16436683242
+2026-12-10T18:15:43.1217743Z ##[group]Run dorny/test-reporter@v2
+2026-12-10T18:15:43.1218051Z with:
+2026-12-10T18:15:43.1218597Z   name: Test rezultati
+2026-12-10T18:15:43.1218848Z   path: TestResults/*.trx
+2026-12-10T18:15:43.1219084Z   reporter: dotnet-trx
+2026-12-10T18:15:43.1219358Z   fail-on-error: false
+2026-12-10T18:15:43.1219662Z   path-replace-backslashes: false
+2026-12-10T18:15:43.1219944Z   list-suites: all
+2026-12-10T18:15:43.1220166Z   list-tests: all
+2026-12-10T18:15:43.1220558Z   max-annotations: 10
+2026-12-10T18:15:43.1220856Z   fail-on-empty: true
+2026-12-10T18:15:43.1221110Z   only-summary: false
+2026-12-10T18:15:43.1221367Z   use-actions-summary: true
+2026-12-10T18:15:43.1221657Z   badge-title: tests
+2026-12-10T18:15:43.1221928Z   collapsed: auto
+2026-12-10T18:15:43.1223869Z   token: ***
+2026-12-10T18:15:43.1224107Z env:
+2026-12-10T18:15:43.1224363Z   DOTNET_NOLOGO: true
+2026-12-10T18:15:43.1224594Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T18:15:43.1224984Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T18:15:43.1225251Z ##[endgroup]
+2026-12-10T18:15:43.1980115Z Action was triggered by pull_request: using SHA from head of source branch
+2026-12-10T18:15:43.1986850Z Check runs will be created with SHA=184d01b5fa174b4ffe8fe42937cce4ead838d4f2
+2026-12-10T18:15:43.1988249Z ##[group]Listing all files tracked by git
+2026-12-10T18:15:43.2033744Z [command]/usr/bin/git ls-files -z
+2026-12-10T18:15:43.2086443Z .github/workflows/ci.yml .gitignore README.md TodoApi.slnx docs/branch-protection.md docs/specifikacija-api.md docs/test-slucajevi.md global.json src/TodoApi/Models/TodoItem.cs src/TodoApi/Program.cs src/TodoApi/Services/TodoRules.cs src/TodoApi/Services/TodoService.cs src/TodoApi/Services/TodoSettings.cs src/TodoApi/Services/TodoValidator.cs src/TodoApi/TodoApi.csproj src/TodoApi/appsettings.json tests/TodoApi.ApiTests/Dtos.cs tests/TodoApi.ApiTests/TodoApi.ApiTests.csproj tests/TodoApi.ApiTests/TodoApiFactory.cs tests/TodoApi.ApiTests/TodoApiTests.cs tests/TodoApi.UnitTests/FixedTimeProvider.cs tests/TodoApi.UnitTests/TodoApi.UnitTests.csproj tests/TodoApi.UnitTests/TodoServiceTests.cs tests/TodoApi.UnitTests/TodoValidatorTests.cs 
+2026-12-10T18:15:43.2091219Z ##[endgroup]
+2026-12-10T18:15:43.2091780Z Found 24 files tracked by GitHub
+2026-12-10T18:15:43.2092828Z Using test report parser 'dotnet-trx'
+2026-12-10T18:15:43.2130410Z ##[group]Creating test report Test rezultati
+2026-12-10T18:15:43.2131134Z Processing test results for check run Test rezultati
+2026-12-10T18:15:43.4756291Z Summary content:
+2026-12-10T18:15:43.4756958Z ## 51 passed, 1 failed and 0 skipped 
+2026-12-10T18:15:43.4757550Z ![Tests failed](https://img.shields.io/badge/tests-51%20passed%2C%201%20failed-critical)
+2026-12-10T18:15:43.4758117Z |Report|Passed|Failed|Skipped|Time|
+2026-12-10T18:15:43.4758686Z |:---|---:|---:|---:|---:|
+2026-12-10T18:15:43.4759787Z |[TestResults/_ip-10-0-129-231_2026-12-10_18_15_39_net10.0.trx](#user-content-tr-samNRA-r0)|30 ✅|||2s|
+2026-12-10T18:15:43.4760677Z |[TestResults/_ip-10-0-129-231_2026-12-10_18_15_40_net10.0.trx](#user-content-tr-samNRA-r1)|21 ✅|1 ❌||2s|
+2026-12-10T18:15:43.4761636Z ## ✅ <a id="user-content-tr-samNRA-r0" href="#user-content-tr-samNRA-r0">TestResults/_ip-10-0-129-231_2026-12-10_18_15_39_net10.0.trx</a>
+2026-12-10T18:15:43.4762339Z **30** tests were completed in **2s** with **30** passed, **0** failed and **0** skipped.
+2026-12-10T18:15:43.4762796Z |Test suite|Passed|Failed|Skipped|Time|
+2026-12-10T18:15:43.4763159Z |:---|---:|---:|---:|---:|
+2026-12-10T18:15:43.4763637Z |[TodoApi.UnitTests.TodoServiceTests](#user-content-tr-samNRA-r0s0)|11 ✅|||41ms|
+2026-12-10T18:15:43.4764363Z |[TodoApi.UnitTests.TodoValidatorTests](#user-content-tr-samNRA-r0s1)|19 ✅|||20ms|
+2026-12-10T18:15:43.4765254Z ### ✅ <a id="user-content-tr-samNRA-r0s0" href="#user-content-tr-samNRA-r0s0">TodoApi.UnitTests.TodoServiceTests</a>
+2026-12-10T18:15:43.4765787Z ```
+2026-12-10T18:15:43.4766163Z ✅ Complete_ActiveItem_SetsCompletedAtFromTimeProvider
+2026-12-10T18:15:43.4766824Z ✅ Complete_AlreadyCompletedItem_ReturnsAlreadyCompleted
+2026-12-10T18:15:43.4767243Z ✅ Complete_UnknownId_ReturnsNotFound
+2026-12-10T18:15:43.4767579Z ✅ Create_ActiveLimitReached_ReturnsLimitReached
+2026-12-10T18:15:43.4767964Z ✅ Create_CompletedItemsDoNotCountTowardLimit_ReturnsCreated
+2026-12-10T18:15:43.4768585Z ✅ Create_InvalidRequest_ReturnsInvalidAndDoesNotStore
+2026-12-10T18:15:43.4768981Z ✅ Create_TitleWithSpaces_StoresTrimmedTitle
+2026-12-10T18:15:43.4769337Z ✅ Create_ValidRequest_AssignsIncrementingIds
+2026-12-10T18:15:43.4769951Z ✅ GetAll_FilterCompleted_ReturnsOnlyMatchingItems
+2026-12-10T18:15:43.4770568Z ✅ GetStats_EmptyList_ReturnsZeroRate
+2026-12-10T18:15:43.4770956Z ✅ GetStats_OneOfThreeCompleted_ReturnsRateRoundedToOneDecimal
+2026-12-10T18:15:43.4771288Z ```
+2026-12-10T18:15:43.4771789Z ### ✅ <a id="user-content-tr-samNRA-r0s1" href="#user-content-tr-samNRA-r0s1">TodoApi.UnitTests.TodoValidatorTests</a>
+2026-12-10T18:15:43.4772250Z ```
+2026-12-10T18:15:43.4773077Z ✅ Validate_DueDateRelativeToToday_ReturnsExpectedResult(daysFromToday: -1, expectError: True)
+2026-12-10T18:15:43.4773700Z ✅ Validate_DueDateRelativeToToday_ReturnsExpectedResult(daysFromToday: 0, expectError: False)
+2026-12-10T18:15:43.4774281Z ✅ Validate_DueDateRelativeToToday_ReturnsExpectedResult(daysFromToday: 1, expectError: False)
+2026-12-10T18:15:43.4774879Z ✅ Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 0, expectError: True)
+2026-12-10T18:15:43.4775412Z ✅ Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 1, expectError: False)
+2026-12-10T18:15:43.4775956Z ✅ Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 5, expectError: False)
+2026-12-10T18:15:43.4776530Z ✅ Validate_PriorityBoundaries_ReturnsExpectedResult(priority: 6, expectError: True)
+2026-12-10T18:15:43.4776950Z ✅ Validate_PriorityMissing_ReturnsPriorityError
+2026-12-10T18:15:43.4777371Z ✅ Validate_TitleLengthOutOfBounds_ReturnsTitleError(length: 2)
+2026-12-10T18:15:43.4777798Z ✅ Validate_TitleLengthOutOfBounds_ReturnsTitleError(length: 51)
+2026-12-10T18:15:43.4778541Z ✅ Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 3)
+2026-12-10T18:15:43.4779046Z ✅ Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 4)
+2026-12-10T18:15:43.4779476Z ✅ Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 49)
+2026-12-10T18:15:43.4780143Z ✅ Validate_TitleLengthWithinBounds_ReturnsNoTitleError(length: 50)
+2026-12-10T18:15:43.4780587Z ✅ Validate_TitleMissingOrWhitespace_ReturnsTitleError(title: "    ")
+2026-12-10T18:15:43.4781070Z ✅ Validate_TitleMissingOrWhitespace_ReturnsTitleError(title: "")
+2026-12-10T18:15:43.4781533Z ✅ Validate_TitleMissingOrWhitespace_ReturnsTitleError(title: null)
+2026-12-10T18:15:43.4781970Z ✅ Validate_TitleWithSurroundingSpaces_IsTrimmedBeforeLengthCheck
+2026-12-10T18:15:43.4782348Z ✅ Validate_ValidRequest_ReturnsNoErrors
+2026-12-10T18:15:43.4782600Z ```
+2026-12-10T18:15:43.4783187Z ## ❌ <a id="user-content-tr-samNRA-r1" href="#user-content-tr-samNRA-r1">TestResults/_ip-10-0-129-231_2026-12-10_18_15_40_net10.0.trx</a>
+2026-12-10T18:15:43.4783775Z **22** tests were completed in **2s** with **21** passed, **1** failed and **0** skipped.
+2026-12-10T18:15:43.4784156Z |Test suite|Passed|Failed|Skipped|Time|
+2026-12-10T18:15:43.4784436Z |:---|---:|---:|---:|---:|
+2026-12-10T18:15:43.4784857Z |[TodoApi.ApiTests.TodoApiTests](#user-content-tr-samNRA-r1s0)|21 ✅|1 ❌||669ms|
+2026-12-10T18:15:43.4785505Z ### ❌ <a id="user-content-tr-samNRA-r1s0" href="#user-content-tr-samNRA-r1s0">TodoApi.ApiTests.TodoApiTests</a>
+2026-12-10T18:15:43.4785916Z ```
+2026-12-10T18:15:43.4786241Z ✅ TC01_PostValidTodo_Returns201WithLocationAndBody
+2026-12-10T18:15:43.4786641Z ✅ TC02_TC03_PostTitleAtLengthBoundary_Returns201(length: 3)
+2026-12-10T18:15:43.4787042Z ✅ TC02_TC03_PostTitleAtLengthBoundary_Returns201(length: 50)
+2026-12-10T18:15:43.4787482Z ✅ TC04_TC05_PostPriorityAtBoundary_Returns201(priority: 1)
+2026-12-10T18:15:43.4787903Z ✅ TC04_TC05_PostPriorityAtBoundary_Returns201(priority: 5)
+2026-12-10T18:15:43.4788259Z ✅ TC06_PostDueDateToday_Returns201
+2026-12-10T18:15:43.4788979Z ✅ TC07_TC08_PostTitleOutsideLengthBounds_Returns400WithTitleError(length: 2)
+2026-12-10T18:15:43.4789487Z ✅ TC07_TC08_PostTitleOutsideLengthBounds_Returns400WithTitleError(length: 51)
+2026-12-10T18:15:43.4789974Z ✅ TC09_PostMissingTitle_Returns400WithTitleError
+2026-12-10T18:15:43.4790409Z ✅ TC10_TC11_PostPriorityOutOfRange_Returns400WithPriorityError(priority: 0)
+2026-12-10T18:15:43.4790917Z ✅ TC10_TC11_PostPriorityOutOfRange_Returns400WithPriorityError(priority: 6)
+2026-12-10T18:15:43.4791408Z ✅ TC12_PostDueDateYesterday_Returns400WithDueDateError
+2026-12-10T18:15:43.4791796Z ✅ TC13_PostMalformedJson_Returns400
+2026-12-10T18:15:43.4792132Z ✅ TC14_PostWhenActiveLimitReached_Returns409
+2026-12-10T18:15:43.4792472Z ✅ TC15_GetExistingTodo_Returns200WithSameTodo
+2026-12-10T18:15:43.4792829Z ✅ TC16_GetNonExistingTodo_Returns404
+2026-12-10T18:15:43.4793192Z ✅ TC17_CompleteActiveTodo_Returns200AndMarksCompleted
+2026-12-10T18:15:43.4793554Z ✅ TC18_CompleteAlreadyCompletedTodo_Returns409
+2026-12-10T18:15:43.4793905Z ✅ TC19_CompleteNonExistingTodo_Returns404
+2026-12-10T18:15:43.4794280Z ✅ TC20_GetTodosFilteredByCompleted_ReturnsOnlyCompleted
+2026-12-10T18:15:43.4794717Z ✅ TC21_GetStatsOneOfThreeCompleted_ReturnsCompletionRate33Point3
+2026-12-10T18:15:43.4795131Z ❌ TC22_PostSeveralRandomValidTodos_AllReturn201
+2026-12-10T18:15:43.4795447Z 	Assert.Equal() Failure: Values differ
+2026-12-10T18:15:43.4795757Z 	Expected: Created
+2026-12-10T18:15:43.4795979Z 	Actual:   BadRequest
+2026-12-10T18:15:43.4796882Z 	   at TodoApi.ApiTests.TodoApiTests.TC22_PostSeveralRandomValidTodos_AllReturn201() in /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/TodoApiTests.cs:line 199
+2026-12-10T18:15:43.4797576Z 	--- End of stack trace from previous location ---
+2026-12-10T18:15:43.4797882Z ```
+2026-12-10T18:15:43.4798587Z ##[endgroup]
+2026-12-10T18:15:43.5020994Z Post job cleanup.
+2026-12-10T18:15:43.5687526Z [command]/usr/bin/git version
+2026-12-10T18:15:43.5725947Z git version 2.56.1
+2026-12-10T18:15:43.5760180Z Temporarily overriding HOME='/home/runner/work/_temp/37a2cb96-87af-4511-843a-fc5955965632' before making global git config changes
+2026-12-10T18:15:43.5761100Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-10T18:15:43.5764966Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI
+2026-12-10T18:15:43.5792611Z Removing SSH command configuration
+2026-12-10T18:15:43.5797735Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-10T18:15:43.5824812Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-10T18:15:43.6024231Z Removing HTTP extra header
+2026-12-10T18:15:43.6029257Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-10T18:15:43.6090898Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-10T18:15:43.6294109Z Removing includeIf entries pointing to credentials config files
+2026-12-10T18:15:43.6300368Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-10T18:15:43.6321724Z includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path
+2026-12-10T18:15:43.6322646Z includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path
+2026-12-10T18:15:43.6323225Z includeif.gitdir:/github/workspace/.git.path
+2026-12-10T18:15:43.6323744Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-10T18:15:43.6341310Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path
+2026-12-10T18:15:43.6362497Z /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6372703Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6411653Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path
+2026-12-10T18:15:43.6427628Z /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6433610Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6458564Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-10T18:15:43.6476274Z /github/runner_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6481614Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6503671Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-10T18:15:43.6519804Z /github/runner_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6532015Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config
+2026-12-10T18:15:43.6558213Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-10T18:15:43.6741079Z Removing credentials config '/home/runner/work/_temp/git-credentials-d3badf58-af05-40f4-b4ad-e31e31dde731.config'
+2026-12-10T18:15:43.6857442Z Cleaning up orphan processes
+2026-12-10T18:15:43.7169195Z Terminate orphan process: pid (2921) (dotnet)
+2026-12-10T18:15:43.7207410Z Terminate orphan process: pid (2922) (dotnet)
+2026-12-10T18:15:43.7227331Z Terminate orphan process: pid (3013) (VBCSCompiler)
+2026-12-10T18:15:43.7304187Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: dorny/test-reporter@v2. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

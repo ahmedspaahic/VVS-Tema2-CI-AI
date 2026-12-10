@@ -1,0 +1,264 @@
+﻿2026-12-10T17:47:00.0016550Z Current runner version: '2.338.2'
+2026-12-10T17:47:00.0041895Z ##[group]Runner Image Provisioner
+2026-12-10T17:47:00.0042914Z Hosted Compute Agent
+2026-12-10T17:47:00.0043555Z Version: 20261111.635
+2026-12-10T17:47:00.0044244Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-10T17:47:00.0045003Z Build Date: 2026-11-11T01:49:01Z
+2026-12-10T17:47:00.0045708Z Worker ID: {a2b56f70-d80c-4516-8f8f-6b6ec8eb6a2a}
+2026-12-10T17:47:00.0046488Z Region: westus
+2026-12-10T17:47:00.0047406Z Cloud: Azure
+2026-12-10T17:47:00.0048094Z ##[endgroup]
+2026-12-10T17:47:00.0049643Z ##[group]Operating System
+2026-12-10T17:47:00.0050307Z Ubuntu
+2026-12-10T17:47:00.0050930Z 26.04.1
+2026-12-10T17:47:00.0051490Z LTS
+2026-12-10T17:47:00.0051994Z ##[endgroup]
+2026-12-10T17:47:00.0052612Z ##[group]Runner Image
+2026-12-10T17:47:00.0053224Z Image: ubuntu-26.04
+2026-12-10T17:47:00.0053824Z Version: 20261129.15.1
+2026-12-10T17:47:00.0055168Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-10T17:47:00.0057103Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-10T17:47:00.0058148Z ##[endgroup]
+2026-12-10T17:47:00.0059655Z ##[group]GITHUB_TOKEN Permissions
+2026-12-10T17:47:00.0061641Z Checks: write
+2026-12-10T17:47:00.0062370Z Contents: read
+2026-12-10T17:47:00.0062951Z Metadata: read
+2026-12-10T17:47:00.0063511Z PullRequests: write
+2026-12-10T17:47:00.0064154Z ##[endgroup]
+2026-12-10T17:47:00.0066313Z Secret source: Actions
+2026-12-10T17:47:00.0067541Z Cache mode: write
+2026-12-10T17:47:00.0068257Z Prepare workflow directory
+2026-12-10T17:47:00.0540141Z Prepare all required actions
+2026-12-10T17:47:00.0611052Z Getting action download info
+2026-12-10T17:47:00.5430825Z Download action repository 'actions/checkout@v6' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+2026-12-10T17:47:00.6614034Z Download action repository 'actions/setup-dotnet@v5' (SHA:26b0ec14cb23fa6904739307f278c14f94c95bf1)
+2026-12-10T17:47:01.0282204Z Download action repository 'actions/upload-artifact@v6' (SHA:b7c566a772e6b6bfb58ed0dc250532a479d7789f)
+2026-12-10T17:47:01.1684827Z Download action repository 'dorny/test-reporter@v2' (SHA:df6247429542221bc30d46a036ee47af1102c451)
+2026-12-10T17:47:01.6529198Z Complete job name: build-and-test
+2026-12-10T17:47:01.7678640Z ##[group]Run actions/checkout@v6
+2026-12-10T17:47:01.7680104Z with:
+2026-12-10T17:47:01.7681086Z   repository: ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T17:47:01.7690632Z   token: ***
+2026-12-10T17:47:01.7691540Z   ssh-strict: true
+2026-12-10T17:47:01.7692458Z   ssh-user: git
+2026-12-10T17:47:01.7693401Z   persist-credentials: true
+2026-12-10T17:47:01.7694438Z   clean: true
+2026-12-10T17:47:01.7695382Z   sparse-checkout-cone-mode: true
+2026-12-10T17:47:01.7696495Z   fetch-depth: 1
+2026-12-10T17:47:01.7697751Z   fetch-tags: false
+2026-12-10T17:47:01.7698709Z   show-progress: true
+2026-12-10T17:47:01.7699663Z   lfs: false
+2026-12-10T17:47:01.7700545Z   submodules: false
+2026-12-10T17:47:01.7701537Z   set-safe-directory: true
+2026-12-10T17:47:01.7702624Z   allow-unsafe-pr-checkout: false
+2026-12-10T17:47:01.7704077Z env:
+2026-12-10T17:47:01.7704941Z   DOTNET_NOLOGO: true
+2026-12-10T17:47:01.7705957Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T17:47:01.7707283Z ##[endgroup]
+2026-12-10T17:47:02.0521456Z Syncing repository: ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T17:47:02.0524986Z ##[group]Getting Git version info
+2026-12-10T17:47:02.0527209Z Working directory is '/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI'
+2026-12-10T17:47:02.0529914Z [command]/usr/bin/git version
+2026-12-10T17:47:02.0531236Z git version 2.56.1
+2026-12-10T17:47:02.0534729Z ##[endgroup]
+2026-12-10T17:47:02.0541880Z Temporarily overriding HOME='/home/runner/work/_temp/81675dda-c6dd-429f-9802-3389bae3a2f5' before making global git config changes
+2026-12-10T17:47:02.0545276Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-10T17:47:02.0549465Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI
+2026-12-10T17:47:02.0561241Z Deleting the contents of '/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI'
+2026-12-10T17:47:02.0565688Z ##[group]Determining repository object format
+2026-12-10T17:47:02.0569184Z ##[endgroup]
+2026-12-10T17:47:02.0571831Z ##[group]Initializing the repository
+2026-12-10T17:47:02.0574921Z [command]/usr/bin/git init /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI
+2026-12-10T17:47:02.0695781Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-10T17:47:02.0700018Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-10T17:47:02.0702591Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-10T17:47:02.0705108Z hint: call:
+2026-12-10T17:47:02.0706664Z hint:
+2026-12-10T17:47:02.0708991Z hint: 	git config --global init.defaultBranch <name>
+2026-12-10T17:47:02.0711531Z hint:
+2026-12-10T17:47:02.0714005Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-10T17:47:02.0718138Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-10T17:47:02.0721210Z hint:
+2026-12-10T17:47:02.0722950Z hint: 	git branch -m <name>
+2026-12-10T17:47:02.0724956Z hint:
+2026-12-10T17:47:02.0727449Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-10T17:47:02.0731568Z Initialized empty Git repository in /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/
+2026-12-10T17:47:02.0743476Z [command]/usr/bin/git remote add origin https://github.com/ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T17:47:02.0789537Z ##[endgroup]
+2026-12-10T17:47:02.0791891Z ##[group]Disabling automatic garbage collection
+2026-12-10T17:47:02.0796330Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-10T17:47:02.0844977Z ##[endgroup]
+2026-12-10T17:47:02.0848912Z ##[group]Setting up auth
+2026-12-10T17:47:02.0851872Z Removing SSH command configuration
+2026-12-10T17:47:02.0860730Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-10T17:47:02.0925035Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-10T17:47:02.1527264Z Removing HTTP extra header
+2026-12-10T17:47:02.1530105Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-10T17:47:02.1566948Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-10T17:47:02.1852416Z Removing includeIf entries pointing to credentials config files
+2026-12-10T17:47:02.1859240Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-10T17:47:02.1894104Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-10T17:47:02.2175037Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-10T17:47:02.2218217Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:02.2259746Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:02.2295687Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:02.2330941Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:02.2360530Z ##[endgroup]
+2026-12-10T17:47:02.2363289Z ##[group]Fetching the repository
+2026-12-10T17:47:02.2371759Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ad72fc9a3ee6107e1fbc8dec987563f113137264:refs/remotes/pull/2/merge
+2026-12-10T17:47:02.6018226Z From https://github.com/ahmedspaahic/VVS-Tema2-CI-AI
+2026-12-10T17:47:02.6019361Z  * [new ref]         ad72fc9a3ee6107e1fbc8dec987563f113137264 -> pull/2/merge
+2026-12-10T17:47:02.6024628Z ##[endgroup]
+2026-12-10T17:47:02.6026060Z ##[group]Determining the checkout info
+2026-12-10T17:47:02.6027276Z ##[endgroup]
+2026-12-10T17:47:02.6031242Z [command]/usr/bin/git sparse-checkout disable
+2026-12-10T17:47:02.6082826Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-10T17:47:02.6112493Z ##[group]Checking out the ref
+2026-12-10T17:47:02.6116013Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/2/merge
+2026-12-10T17:47:02.6184947Z Note: switching to 'refs/remotes/pull/2/merge'.
+2026-12-10T17:47:02.6185741Z 
+2026-12-10T17:47:02.6186390Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-10T17:47:02.6187658Z changes and commit them, and you can discard any commits you make in this
+2026-12-10T17:47:02.6188940Z state without impacting any branches by switching back to a branch.
+2026-12-10T17:47:02.6189830Z 
+2026-12-10T17:47:02.6190466Z If you want to create a new branch to retain commits you create, you may
+2026-12-10T17:47:02.6191944Z do so (now or later) by using -c with the switch command. Example:
+2026-12-10T17:47:02.6192744Z 
+2026-12-10T17:47:02.6193215Z   git switch -c <new-branch-name>
+2026-12-10T17:47:02.6193808Z 
+2026-12-10T17:47:02.6194288Z Or undo this operation with:
+2026-12-10T17:47:02.6194883Z 
+2026-12-10T17:47:02.6195139Z   git switch -
+2026-12-10T17:47:02.6195447Z 
+2026-12-10T17:47:02.6195865Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-10T17:47:02.6196393Z 
+2026-12-10T17:47:02.6197418Z HEAD is now at ad72fc9 Merge 12043febee9351b42823286ad9db464b085c5ca6 into 3eb2892789be1dcd76ec85a23e66399b036cc9b4
+2026-12-10T17:47:02.6199628Z ##[endgroup]
+2026-12-10T17:47:02.6241312Z [command]/usr/bin/git log -1 --format=%H
+2026-12-10T17:47:02.6266212Z ad72fc9a3ee6107e1fbc8dec987563f113137264
+2026-12-10T17:47:02.6539689Z ##[group]Run actions/setup-dotnet@v5
+2026-12-10T17:47:02.6540308Z with:
+2026-12-10T17:47:02.6540797Z   dotnet-version: 10.0.x
+2026-12-10T17:47:02.6541313Z   cache: false
+2026-12-10T17:47:02.6541778Z env:
+2026-12-10T17:47:02.6542233Z   DOTNET_NOLOGO: true
+2026-12-10T17:47:02.6542760Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T17:47:02.6543304Z ##[endgroup]
+2026-12-10T17:47:02.8026361Z [command]/home/runner/work/_actions/actions/setup-dotnet/v5/externals/install-dotnet.sh --skip-non-versioned-files --runtime dotnet --channel LTS
+2026-12-10T17:47:03.2847571Z dotnet-install: Attempting to download using aka.ms link https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz
+2026-12-10T17:47:03.4421702Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz size is 36689690 bytes.
+2026-12-10T17:47:03.4430190Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz
+2026-12-10T17:47:03.9258030Z dotnet-install: Downloaded file size is 36689690 bytes.
+2026-12-10T17:47:03.9259123Z dotnet-install: The remote and local file sizes are equal.
+2026-12-10T17:47:03.9556675Z dotnet-install: Installed version is 10.0.16
+2026-12-10T17:47:03.9650039Z dotnet-install: Adding to current process PATH: `/usr/share/dotnet`. Note: This change will be visible only when sourcing script.
+2026-12-10T17:47:03.9652185Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-12-10T17:47:03.9658785Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-12-10T17:47:03.9659735Z dotnet-install: Installation finished successfully.
+2026-12-10T17:47:03.9679849Z [command]/home/runner/work/_actions/actions/setup-dotnet/v5/externals/install-dotnet.sh --skip-non-versioned-files --channel 10.0
+2026-12-10T17:47:04.3198410Z dotnet-install: Attempting to download using aka.ms link https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz
+2026-12-10T17:47:05.0807405Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz size is 243163691 bytes.
+2026-12-10T17:47:05.0814449Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz
+2026-12-10T17:47:08.1766632Z dotnet-install: Downloaded file size is 243163691 bytes.
+2026-12-10T17:47:08.1767834Z dotnet-install: The remote and local file sizes are equal.
+2026-12-10T17:47:08.4267390Z dotnet-install: Installed version is 10.0.405
+2026-12-10T17:47:08.4360895Z dotnet-install: Adding to current process PATH: `/usr/share/dotnet`. Note: This change will be visible only when sourcing script.
+2026-12-10T17:47:08.4362678Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-12-10T17:47:08.4364006Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-12-10T17:47:08.4365042Z dotnet-install: Installation finished successfully.
+2026-12-10T17:47:08.4544460Z ##[group]Run dotnet restore TodoApi.slnx
+2026-12-10T17:47:08.4544917Z [36;1mdotnet restore TodoApi.slnx[0m
+2026-12-10T17:47:08.4582739Z shell: /usr/bin/bash -e {0}
+2026-12-10T17:47:08.4583026Z env:
+2026-12-10T17:47:08.4583228Z   DOTNET_NOLOGO: true
+2026-12-10T17:47:08.4583489Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T17:47:08.4583771Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T17:47:08.4584030Z ##[endgroup]
+2026-12-10T17:47:18.8438749Z   Determining projects to restore...
+2026-12-10T17:47:19.1762588Z ##[error]/usr/share/dotnet/sdk/9.0.321/Sdks/Microsoft.NET.Sdk/targets/Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: The current .NET SDK does not support targeting .NET 10.0.  Either target .NET 9.0 or lower, or use a version of the .NET SDK that supports .NET 10.0. Download the .NET SDK from https://aka.ms/dotnet/download [/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/src/TodoApi/TodoApi.csproj]
+2026-12-10T17:47:19.1779829Z ##[error]/usr/share/dotnet/sdk/9.0.321/Sdks/Microsoft.NET.Sdk/targets/Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: The current .NET SDK does not support targeting .NET 10.0.  Either target .NET 9.0 or lower, or use a version of the .NET SDK that supports .NET 10.0. Download the .NET SDK from https://aka.ms/dotnet/download [/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.ApiTests/TodoApi.ApiTests.csproj]
+2026-12-10T17:47:19.1787263Z ##[error]/usr/share/dotnet/sdk/9.0.321/Sdks/Microsoft.NET.Sdk/targets/Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: The current .NET SDK does not support targeting .NET 10.0.  Either target .NET 9.0 or lower, or use a version of the .NET SDK that supports .NET 10.0. Download the .NET SDK from https://aka.ms/dotnet/download [/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/tests/TodoApi.UnitTests/TodoApi.UnitTests.csproj]
+2026-12-10T17:47:19.2105279Z ##[error]Process completed with exit code 1.
+2026-12-10T17:47:19.2199496Z ##[group]Run actions/upload-artifact@v6
+2026-12-10T17:47:19.2199832Z with:
+2026-12-10T17:47:19.2200051Z   name: test-results
+2026-12-10T17:47:19.2200275Z   path: TestResults/
+2026-12-10T17:47:19.2200501Z   if-no-files-found: warn
+2026-12-10T17:47:19.2200743Z   compression-level: 6
+2026-12-10T17:47:19.2201165Z   overwrite: false
+2026-12-10T17:47:19.2201395Z   include-hidden-files: false
+2026-12-10T17:47:19.2201636Z env:
+2026-12-10T17:47:19.2201825Z   DOTNET_NOLOGO: true
+2026-12-10T17:47:19.2202054Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T17:47:19.2202325Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T17:47:19.2202571Z ##[endgroup]
+2026-12-10T17:47:19.3999597Z ##[warning]No files were found with the provided path: TestResults/. No artifacts will be uploaded.
+2026-12-10T17:47:19.4507416Z ##[group]Run dorny/test-reporter@v2
+2026-12-10T17:47:19.4548358Z with:
+2026-12-10T17:47:19.4548775Z   name: Test rezultati
+2026-12-10T17:47:19.4549199Z   path: TestResults/*.trx
+2026-12-10T17:47:19.4549617Z   reporter: dotnet-trx
+2026-12-10T17:47:19.4550003Z   fail-on-error: false
+2026-12-10T17:47:19.4550393Z   path-replace-backslashes: false
+2026-12-10T17:47:19.4550837Z   list-suites: all
+2026-12-10T17:47:19.4551201Z   list-tests: all
+2026-12-10T17:47:19.4551554Z   max-annotations: 10
+2026-12-10T17:47:19.4551954Z   fail-on-empty: true
+2026-12-10T17:47:19.4552336Z   only-summary: false
+2026-12-10T17:47:19.4552701Z   use-actions-summary: true
+2026-12-10T17:47:19.4553097Z   badge-title: tests
+2026-12-10T17:47:19.4553451Z   collapsed: auto
+2026-12-10T17:47:19.4558799Z   token: ***
+2026-12-10T17:47:19.4559144Z env:
+2026-12-10T17:47:19.4559464Z   DOTNET_NOLOGO: true
+2026-12-10T17:47:19.4559864Z   DOTNET_CLI_TELEMETRY_OPTOUT: true
+2026-12-10T17:47:19.4560400Z   DOTNET_ROOT: /usr/share/dotnet
+2026-12-10T17:47:19.4560851Z ##[endgroup]
+2026-12-10T17:47:19.6179589Z Action was triggered by pull_request: using SHA from head of source branch
+2026-12-10T17:47:19.6196113Z Check runs will be created with SHA=12043febee9351b42823286ad9db464b085c5ca6
+2026-12-10T17:47:19.6199299Z ##[group]Listing all files tracked by git
+2026-12-10T17:47:19.6297748Z [command]/usr/bin/git ls-files -z
+2026-12-10T17:47:19.6488222Z .github/workflows/ci.yml .gitignore README.md TodoApi.slnx docs/branch-protection.md docs/specifikacija-api.md docs/test-slucajevi.md global.json src/TodoApi/Models/TodoItem.cs src/TodoApi/Program.cs src/TodoApi/Services/TodoRules.cs src/TodoApi/Services/TodoService.cs src/TodoApi/Services/TodoSettings.cs src/TodoApi/Services/TodoValidator.cs src/TodoApi/TodoApi.csproj src/TodoApi/appsettings.json tests/TodoApi.ApiTests/Dtos.cs tests/TodoApi.ApiTests/TodoApi.ApiTests.csproj tests/TodoApi.ApiTests/TodoApiFactory.cs tests/TodoApi.ApiTests/TodoApiTests.cs tests/TodoApi.UnitTests/FixedTimeProvider.cs tests/TodoApi.UnitTests/TodoApi.UnitTests.csproj tests/TodoApi.UnitTests/TodoServiceTests.cs tests/TodoApi.UnitTests/TodoValidatorTests.cs 
+2026-12-10T17:47:19.6506205Z ##[endgroup]
+2026-12-10T17:47:19.6527622Z Found 24 files tracked by GitHub
+2026-12-10T17:47:19.6557545Z Using test report parser 'dotnet-trx'
+2026-12-10T17:47:19.6650939Z ##[group]Creating test report Test rezultati
+2026-12-10T17:47:19.6653499Z ##[warning]No file matches path TestResults/*.trx
+2026-12-10T17:47:19.6668364Z ##[endgroup]
+2026-12-10T17:47:19.6671238Z ##[error]No test report files were found
+2026-12-10T17:47:19.7060522Z Post job cleanup.
+2026-12-10T17:47:19.8595729Z [command]/usr/bin/git version
+2026-12-10T17:47:19.8685230Z git version 2.56.1
+2026-12-10T17:47:19.8778365Z Temporarily overriding HOME='/home/runner/work/_temp/f0502f15-6864-4d95-b6f8-70fe2c3fe508' before making global git config changes
+2026-12-10T17:47:19.8787802Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-10T17:47:19.8798451Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI
+2026-12-10T17:47:19.8863778Z Removing SSH command configuration
+2026-12-10T17:47:19.8874038Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-10T17:47:19.8955380Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-10T17:47:19.9655252Z Removing HTTP extra header
+2026-12-10T17:47:19.9678234Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-10T17:47:19.9694303Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-10T17:47:20.0218103Z Removing includeIf entries pointing to credentials config files
+2026-12-10T17:47:20.0219561Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-10T17:47:20.0258501Z includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path
+2026-12-10T17:47:20.0278626Z includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path
+2026-12-10T17:47:20.0296541Z includeif.gitdir:/github/workspace/.git.path
+2026-12-10T17:47:20.0297832Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-10T17:47:20.0300785Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path
+2026-12-10T17:47:20.0330069Z /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0370218Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git.path /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0442589Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path
+2026-12-10T17:47:20.0461753Z /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0518876Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/VVS-Tema2-CI-AI/VVS-Tema2-CI-AI/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0594028Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-10T17:47:20.0618067Z /github/runner_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0679355Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0759473Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-10T17:47:20.0768001Z /github/runner_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0818541Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config
+2026-12-10T17:47:20.0838318Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-10T17:47:20.1215421Z Removing credentials config '/home/runner/work/_temp/git-credentials-6e25a776-f406-4663-9fc9-1ddc029b2502.config'
+2026-12-10T17:47:20.1435394Z Cleaning up orphan processes
+2026-12-10T17:47:20.1738458Z Terminate orphan process: pid (2906) (dotnet)
+2026-12-10T17:47:20.1761661Z Terminate orphan process: pid (2907) (dotnet)
+2026-12-10T17:47:20.1893473Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: dorny/test-reporter@v2. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
