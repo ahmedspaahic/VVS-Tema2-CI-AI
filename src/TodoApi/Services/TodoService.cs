@@ -96,7 +96,8 @@ public sealed class TodoService(TodoValidator validator, TimeProvider timeProvid
             var total = _items.Count;
             var completed = _items.Count(i => i.IsCompleted);
             // Procenat završenih, zaokružen na 1 decimalu. Prazna lista -> 0 (izbjegavamo dijeljenje nulom).
-            var rate = total == 0 ? 0 : Math.Round(completed * 100.0 / total, 1);
+            var percent = total == 0 ? 0 : completed * 100 / total;
+            var rate = Math.Round((double)percent, 1);
             return new TodoStats(total, completed, total - completed, rate);
         }
     }
