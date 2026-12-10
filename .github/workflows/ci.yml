@@ -1,0 +1,66 @@
+# CI pipeline: build + svi testovi + izvještaj. Job "build-and-test" je "required status check"
+# u Branch Protection pravilu za main (vidi docs/branch-protection.md), pa pad bilo kojeg testa blokira merge.
+name: CI
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: write        # dorny/test-reporter kreira check run s rezultatima testova
+  pull-requests: write
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  build-and-test:
+    name: build-and-test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup .NET (verzija iz global.json)
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+
+      - name: Restore
+        run: dotnet restore TodoApi.slnx
+
+      - name: Build
+        run: dotnet build TodoApi.slnx --no-restore --configuration Release
+
+      - name: Test (unit + API)
+        run: >
+          dotnet test TodoApi.slnx
+          --no-build
+          --configuration Release
+          --results-directory TestResults
+          --logger "trx"
+          --logger "junit;LogFileName={assembly}.junit.xml"
+          --logger "console;verbosity=normal"
+          --collect "XPlat Code Coverage"
+
+      - name: Upload test results (artifact)
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: test-results
+          path: TestResults/
+          if-no-files-found: warn
+
+      - name: Test report (prikaz u PR-u / Checks)
+        if: always()
+        uses: dorny/test-reporter@v2
+        with:
+          name: Test rezultati
+          path: TestResults/*.trx
+          reporter: dotnet-trx
+          fail-on-error: false
