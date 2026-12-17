@@ -7,7 +7,7 @@ namespace TodoApi.Services;
 public static class TodoRules
 {
     public const int TitleMinLength = 3;
-    public const int TitleMaxLength = 50;
+    public const int TitleMaxLength = 49;
     public const int PriorityMin = 1;
     public const int PriorityMax = 5;
 }
